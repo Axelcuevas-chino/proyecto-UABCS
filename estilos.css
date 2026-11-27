@@ -1,0 +1,361 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #263238;
+    line-height: 1.7;
+}
+
+header {
+    background: #003B70;
+    color: white;
+}
+
+.encabezado {
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo span {
+    font-size: 30px;
+    font-weight: bold;
+    color: #e4b83f;
+}
+
+.logo p {
+    font-size: 12px;
+}
+
+.proyecto {
+    color: #e4b83f;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background: #002b52;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 18px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.activo {
+    background: #d9a629;
+    color: #003B70;
+}
+
+.portada {
+    min-height: 400px;
+    padding: 70px 10%;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(120deg, #003B70, #17649a);
+    color: white;
+}
+
+.portada-texto {
+    max-width: 700px;
+}
+
+.etiqueta {
+    color: #f1c75b;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.portada h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.portada p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.boton {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #d9a629;
+    color: #003B70;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.contenido {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+.contenido h2 {
+    color: #003B70;
+    margin-bottom: 18px;
+    border-left: 5px solid #d9a629;
+    padding-left: 12px;
+}
+
+.contenido p {
+    margin-bottom: 15px;
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.tarjeta {
+    padding: 22px;
+    border: 1px solid #e2e7ed;
+    border-radius: 9px;
+    background: #f8fafc;
+}
+
+.tarjeta h3 {
+    color: #003B70;
+    margin-bottom: 12px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #003B70;
+    color: white;
+}
+
+@media (max-width: 700px) {
+    .encabezado {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+    }
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .portada h1 {
+        font-size: 32px;
+    }
+
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .contenido {
+        margin: 18px 12px;
+        padding: 20px;
+    }
+}
+
+.tarjeta a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #003B70;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.tarjeta a:hover {
+    color: #d9a629;
+    text-decoration: underline;
+}
+
+.pasos {
+    padding-left: 25px;
+}
+
+.pasos li {
+    padding: 10px;
+    margin-bottom: 8px;
+    background: #f1f5f9;
+    border-left: 4px solid #d9a629;
+    border-radius: 5px;
+}
+
+.fuentes {
+    padding-left: 25px;
+}
+
+.fuentes li {
+    margin: 12px 0;
+}
+
+.fuentes a {
+    color: #003B70;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.fuentes a:hover {
+    color: #d9a629;
+    text-decoration: underline;
+}
+
+.referencia {
+    padding: 20px;
+    margin: 18px 0;
+    background: #f8fafc;
+    border-left: 4px solid #d9a629;
+    border-radius: 6px;
+}
+
+.referencia p {
+    margin-bottom: 10px;
+}
+
+.referencia a {
+    color: #003B70;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.referencia a:hover {
+    color: #d9a629;
+    text-decoration: underline;
+}
+
+/* LOGOTIPO INSTITUCIONAL */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.logo img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    background: white;
+    border-radius: 50%;
+    padding: 4px;
+}
+
+/* BOTÓN DEL MENÚ */
+.menu-toggle {
+    display: none;
+    background: #d9a629;
+    color: #003B70;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 15px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* BOTÓN REGRESAR ARRIBA */
+#btn-arriba {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #d9a629;
+    color: #003B70;
+    border: none;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    font-size: 24px;
+    cursor: pointer;
+    display: none;
+    z-index: 1000;
+    box-shadow: 0 3px 10px #00000030;
+}
+
+#btn-arriba.visible {
+    display: block;
+}
+
+#btn-arriba:hover {
+    background: #003B70;
+    color: white;
+}
+
+/* DISEÑO PARA CELULARES */
+@media (max-width: 700px) {
+
+    .encabezado {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+    }
+
+    .logo {
+        flex-direction: column;
+    }
+
+    .logo img {
+        width: 65px;
+        height: 65px;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 10px;
+    }
+
+    .menu-toggle {
+        display: block;
+        align-self: flex-end;
+    }
+
+    nav a {
+        display: none;
+        text-align: center;
+    }
+
+    nav.menu-abierto a {
+        display: block;
+    }
+
+    .portada h1 {
+        font-size: 30px;
+    }
+
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .contenido {
+        margin: 18px 12px;
+        padding: 20px;
+    }
+}
+
+/* IMÁGENES DEL PROYECTO */
+
+.imagen-seccion {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 0 20px;
+}
+
+.imagen-seccion img {
+    width: 100%;
+    max-height: 380px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000020;
+}
